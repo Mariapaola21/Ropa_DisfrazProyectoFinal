@@ -26,4 +26,5 @@ Homestead.json
 .env.backup
 .phpactor.json
 auth.json
-config.bat
+
+.env
